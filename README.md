@@ -1,54 +1,39 @@
-# Vite React TypeScript Project
+# Preethi — Interactive Proposal Experience
 
-This project is a Vite-based React application written in TypeScript.
+A small interactive, scene-based web experience built with React and TypeScript. Its scenes guide a visitor through an animated introduction, a personalized name entry, a proposal, and celebration or ending states.
 
-## Setup
+## Stack
 
-Install dependencies:
+- React 18 and TypeScript
+- Vite
+- Tailwind CSS
+- Cloudflare Wrangler tooling for the configured deployment workflow
+
+## Run locally
+
+Requires Node.js 20.19 or newer.
 
 ```bash
 npm install
-```
-
-Run the development server:
-
-```bash
 npm run dev
 ```
 
-Build for production:
+Useful project commands:
 
 ```bash
 npm run build
-```
-
-Preview the production build locally:
-
-```bash
+npm run lint
+npm run typecheck
 npm run preview
 ```
 
-Lint the project:
+`npm run deploy` builds the app and invokes Wrangler. Configure and verify the Cloudflare account and target before deploying.
 
-```bash
-npm run lint
-```
+## Source layout
 
-Type-check the project:
+- `src/components/scenes/` — individual experience scenes
+- `src/hooks/` — scene state and interaction hooks
+- `src/utils/` — animation helpers
+- `wrangler.jsonc` — Cloudflare project configuration
 
-```bash
-npm run typecheck
-```
-
-## Project structure
-
-- `src/` — application source code
-- `src/components/scenes/` — React scene components
-- `src/hooks/` — custom hooks
-- `src/utils/` — utility modules
-- `vite.config.ts` — Vite configuration
-- `tailwind.config.js` — Tailwind CSS configuration
-
-## GitHub
-
-The project is pushed to the configured GitHub remote and tracking branch `main`.
+Review all names, messages, and media in the app before sharing a personalized deployment. The MIT license applies to original source code and documentation, not third-party content.
